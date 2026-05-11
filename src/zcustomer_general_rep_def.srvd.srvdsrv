@@ -1,0 +1,14 @@
+@EndUserText.label: 'CUSTOMER GENERAL REPORT'
+define service ZCUSTOMER_GENERAL_REP_DEF {
+  expose ZCUSTOMER_F4                as CUSTOMER_F4;
+  expose ZDivision_F4                as Division_F4;
+  expose ZDistributionChannel_F4     as DistributionChannel_F4;
+  expose I_SalesOrganizationText     as Sales_Organization_f4;
+  expose ZGENERAL_DATA_TAB           as GENERAL_DATA_TAB;
+  expose ZCUSTOMER_CODE              as CUSTOMER_CODE;
+  expose ZSALES_AREA_DATA            as SALES_AREA_DATA;
+  expose ZPARTNER_FUNCTION           as PARTNER_FUNCTION;
+  expose ZCUSTOMER_CREDIT_LIMIT_DATA as CUSTOMER_CREDIT_LIMIT;
+  expose I_SalesDistrictText         as sales_Districtf4;
+  expose ZCOUNTRYTEXT_F4             as COUNTRYTEXT_F4;
+}

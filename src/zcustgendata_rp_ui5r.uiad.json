@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Customer General Data"
+  },
+  "ui5AppDetails": {
+    "appId": "zcustgendatarp"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_773CD078ACF96C80FCE4BEE3E935CA82F2F0A088_TM",
+    "semanticObject": "ZCUSTGENDATA_RP_8",
+    "action": "DISPLAY",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_773CD078ACF96C80FCE4BEE3E935CA82F2F0A088_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Customer General Data",
+        "subtitle": "Report"
+      }
+    }
+  ]
+}
